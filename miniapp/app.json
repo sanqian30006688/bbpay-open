@@ -1,0 +1,7 @@
+{
+  "pages": ["pages/index/index", "pages/pay/index"],
+  "window": {
+    "defaultTitle": "BBpay",
+    "titleBarColor": "#0C1222"
+  }
+}
